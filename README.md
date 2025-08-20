@@ -3,7 +3,9 @@
 
 <h2 align="left">Link: https://fahimfaisaladitto.github.io/privacy-policy/ </h2>
 
-# screenshots
+# Screenshots
+<img width="403" height="819" alt="iPhone-13-PRO-fahimfaisaladitto github io (13)" src="https://github.com/user-attachments/assets/412c29fc-c4a3-48f8-ad18-24b8b4dff216" />
+<img width="403" height="819" alt="iPhone-13-PRO-fahimfaisaladitto github io (14)" src="https://github.com/user-attachments/assets/45f8705a-67ca-4995-8702-9469e11085c5" />
 
 
 
